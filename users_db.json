@@ -1,0 +1,27 @@
+{
+    "test": {
+        "password_hash": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea",
+        "shareA_path": "server_shares/test_shareA.png",
+        "template_path": "templates/test_template.png"
+    },
+    "demo": {
+        "password_hash": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea",
+        "shareA_path": "server_shares/demo_shareA.png",
+        "template_path": "templates/demo_template.png"
+    },
+    "dem": {
+        "password_hash": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea",
+        "shareA_path": "server_shares/dem_shareA.png",
+        "template_path": "templates/dem_template.png"
+    },
+    "affaan": {
+        "password_hash": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea",
+        "shareA_path": "server_shares/affaan_shareA.png",
+        "template_path": "templates/affaan_template.png"
+    },
+    "affan": {
+        "password_hash": "2a97516c354b68848cdbd8f54a226a0a55b21ed138e207ad6c5cbb9c00aa5aea",
+        "shareA_path": "server_shares/affan_shareA.png",
+        "template_path": "templates/affan_template.png"
+    }
+}
